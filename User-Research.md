@@ -1,8 +1,8 @@
 # User Research
 
-We need to first understand how people look for books, decide to read a book, and what their habits are. This will inform the design of our app. To collect this information, we sent out a survey to 60 people: [Reader Insights Survey](https://forms.office.com/Pages/DesignPageV2.aspx?origin=NeoPortalPage&subpage=design&id=v4j5cvGGr0GRqy180BHbR6GuGjCYODNMtbsLItzNyt1UMlBQT0ZLVjFQMlIyT1JTRlJCVkxPUktNQi4u) & Encuesta de Opiniones del Lector.
+We need to first understand how people look for books, decide to read a book, and what their habits are. This will inform the design of our app. To collect this information, we sent out a survey to 60 people: [Reader Insights Survey](https://forms.office.com/Pages/DesignPageV2.aspx?origin=NeoPortalPage&subpage=design&id=v4j5cvGGr0GRqy180BHbR6GuGjCYODNMtbsLItzNyt1UMlBQT0ZLVjFQMlIyT1JTRlJCVkxPUktNQi4u) & [Encuesta de Opiniones del Lector](https://forms.office.com/r/ipJuaFV9x3).
 
-**Here's What People Said:**
+### Here's What People Said:
 1. 43% of people enjoying reading "very much" or "extremely"
 2. the top 3 genres are fiction, non-fiction, and science fiction/fantasy
 3. 86% of people set occasional or consistent reading goals
@@ -21,7 +21,7 @@ We need to first understand how people look for books, decide to read a book, an
 13. People find it fairly easy to discover books matching their interests
 14. Respondents were aged 22-63 and 65% were female.
 
-**Here's What We Learned:**
+### Here's What We Learned:
 - People do not know if they can trust reviews, ratings, and book descriptions
   - They worry about the credibility of ratings, if the description accurately portrays the book, and if the reviews are honest
 - People read at night and want a dark mode
@@ -31,8 +31,12 @@ We need to first understand how people look for books, decide to read a book, an
 - Annotation: book mark, text editing, search text
 - Find: see where you can find the book, is it in a library? bookstore? online?
 
-**Differences B/W English & Spanish Responses:**
+### Differences B/W English & Spanish Responses:
 - Author and popularity were more important for Spanish respondents
 - It's slightly more difficult to find books
 - Both bring up the issue of a clear book description
 
+### Takeaways:
+- **Description:** Should authors be the ones to provide book descriptions? If so, should we have readers confirm if it's an accurate description once they've read the book? Should readers be the ones to provide a description? Should AI?
+- **User Interface:** By default, should be in dark mode. Should be minimalist, distraction free, and low contrast. Users should be able to change font size, contrast, etc.
+- **Recommendations:** Recommendations need to be very human. They should come from suggestions from friends, be highlighted by notable figures, etc. People want human recommendations FAR MORE than AI (even if it's custom). This tells us that people would rather have a _good_ book than one that perfectly matches their taste.
