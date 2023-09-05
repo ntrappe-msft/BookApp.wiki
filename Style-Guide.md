@@ -1,2 +1,3 @@
 # Style Guide
-How to make sure code passes the linters. (Potentially will remove).
+
+We're using React typescript which means files, components, variables, and functions should all use **PascalCase**.
