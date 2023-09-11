@@ -1,10 +1,21 @@
 # Testing Guide
 
 #### Table of Contents
+1. [Getting Started](#getting-started)
 1. [Component Testing: React Components](#react-component)
 2. [Component Testing: Functions](#functions)
 3. [E2E Testing](#end-to-end-e2e-testing)
 4. [Performance Testing](#performance-testing)
+
+## Getting Started
+```ruby
+// Run Cypress with UI
+npx cypress open
+// Run only component tests
+npx cypress run --component
+// Run only end-to-end tests
+npx cypress run --e2e
+```
 
 ## Component Testing
 ### React Components
