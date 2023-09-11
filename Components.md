@@ -26,12 +26,13 @@ export default Placeholder;
 
 ### Importing Functions
 If you want it to use functions from another file, you can import them at the top like so:
-```
+```javascript
 // HelperFunctions.tsx
 export function HelperFunction1() { return "sup"; }
 export function HelperFunction2() { return 3; }
 ```
-```javscript
+```javascript
+// Placeholder.tsx
 import React from 'react'
 import { HelperFunction1, HelperFunction2 } from 'HelperFunctions.tsx';
 ```
