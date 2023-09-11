@@ -8,7 +8,10 @@
 4. [Performance Testing](#performance-testing)
 
 ## Getting Started
-```ruby
+```javascript
+// Install dependencies
+npm i cypress --save-dev
+npm i @types/jest --save-dev
 // Run Cypress with UI
 npx cypress open
 // Run only component tests
