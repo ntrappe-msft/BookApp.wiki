@@ -1,8 +1,13 @@
 # Testing Guide
-How to create, build, and run tests.
+
+#### Table of Contents
+1. [Component Testing: React Components](#react-component)
+2. [Component Testing: Functions](#functions)
+3. [E2E Testing](#end-to-end-e2e-testing)
+4. [Performance Testing](#performance-testing)
 
 ## Component Testing
-### React Component
+### React Components
 Let's say we've defined the following component in `Book.tsx`:
 ```javascript
 // in Book.tsx
