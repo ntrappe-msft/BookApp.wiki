@@ -12,6 +12,8 @@
 // Install dependencies
 npm i cypress --save-dev
 npm i @types/jest --save-dev
+```
+```javascript
 // Run Cypress with UI
 npx cypress open
 // Run only component tests
