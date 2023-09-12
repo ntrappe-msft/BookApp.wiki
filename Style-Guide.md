@@ -1,8 +1,76 @@
-# Style Guide
+# React Style Guide
+This guide only containers instructions for React TypeScript as they're the most common things everyone will touch. CSS and HTML are handled by one person and won't be defined here.
 
 ## Naming 
 
-We're using React typescript which means files, components, variables, and functions should all use **PascalCase**.
+We're using React typescript which means files, components, enumerations, and states should all use **PascalCase**. Variables, functions, properties, and custom hooks can all use **camelCase**. Global variables should be in all caps.
+
+### PascalCase
+```javascript
+// React Components
+export default function Book() {
+    return (< />);
+}
+
+const Todo = () => {
+   //...
+}
+```
+
+```javascript
+// File Names
+Book.css
+Book.tsx
+BookHelpers.tsx
+```
+
+```javascript
+// Enums
+const RequestType = {
+   //...
+}
+```
+
+### camelCase
+```javascript
+// Variable Name
+const userName = "name";
+```
+
+```javascript
+// Function Name
+const getFullName = (firstName, lastName) => {
+    return `${firstName} ${lastName}`;
+}
+```
+
+```javascript
+// Object Properties
+const user = {
+  userName: "sathishskdev",
+  firstName: "Sathish",
+  lastName: "Kumar"
+}
+```
+
+```javascript
+// CSS Module Class Names
+.headerContainer {
+    display: "flex";
+}
+```
+
+```javascript
+// Custom Hooks
+const withTimer = () => {
+  //...
+```
+
+### ALL CAPS
+```javascript
+// Globals
+const PI = 3.14159;
+```
 
 ## Commenting
 
