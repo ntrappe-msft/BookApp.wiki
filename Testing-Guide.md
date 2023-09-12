@@ -22,6 +22,10 @@ npx cypress run --component
 npx cypress run --e2e
 ```
 
+## Syntax
+- [Cypress Component Test Examples](https://docs.cypress.io/guides/component-testing/react/examples)
+- Cypress uses **Chai** commands to write test. [Find all the commands here.](https://www.chaijs.com/api/bdd/)
+
 ## Component Testing
 ### React Components
 Let's say we've defined the following component in `Book.tsx`:
