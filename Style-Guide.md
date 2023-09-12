@@ -25,6 +25,11 @@ BookHelpers.tsx
 ```
 
 ```javascript
+// React States
+const [Title, SetTitle] = useState<string>('Untitled');
+```
+
+```javascript
 // Enums
 const RequestType = {
    //...
