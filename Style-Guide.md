@@ -47,9 +47,9 @@ const getFullName = (firstName, lastName) => {
 ```javascript
 // Object Properties
 const user = {
-  userName: "sathishskdev",
-  firstName: "Sathish",
-  lastName: "Kumar"
+  userName: "jdoe",
+  firstName: "Jan",
+  lastName: "Doe"
 }
 ```
 
