@@ -35,6 +35,7 @@ function Book() {
     return (
     <>
       <p id="book-text">Hello World</p>
+      <p class="welcome">Hola Mundo</p>
     </>
   )
 }
@@ -61,7 +62,10 @@ If tests pass on this, good, the Book component is now exposed. Next, let's chec
 describe('Render Book Component', () => {
     it('Mount + Check Contents of <Book />', () => {
         cy.mount(<Book />)
-        cy.get('[id=book-text]').should('have.text', 'Hello World')
+        // Find element via ID
+        cy.get('#book-text').should('have.text', 'Hello World')
+        // Find element via class
+        cy.get('.welcome').should('have.text', 'Hola Mundo')
     })
 })
 ```
